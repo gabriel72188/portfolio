@@ -20,7 +20,7 @@ export const es = {
     title: 'PROYECTOS',
     viewAll: 'Ver todos',
     allTitle: 'TODOS LOS PROYECTOS',
-    demo: 'Demo',
+    demo: 'Abrir',
     git: 'Codigo',
   },
   contact: {
