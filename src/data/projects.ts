@@ -39,7 +39,7 @@ export const projects: Project[] = [
     },
     img: '/movies.png',
     tech: ['React', 'Vite', 'Tailwind CSS', 'PostCSS', 'ESLint', 'JavaScript'],
-    demo: 'https://movies.gabrielmq.com/',
+    demo: 'https://gabrielmq.is-a.dev/peliculas/',
     git: 'https://github.com/gabriel72188/peliculas.git',
     n: '02',
   },
