@@ -11,6 +11,23 @@ export interface Project {
 export const projects: Project[] = [
   {
     es: {
+      title: 'ASCII BOSS FIGHT',
+      short: 'Juego 3D de combate contra jefe en el navegador con pipeline de renderizado ASCII por GPU (Three.js y WebGL).',
+      long: 'Videojuego 3D de acción en el navegador desarrollado con TypeScript, Three.js y Vite. Implementa un pipeline de post-procesado personalizado en GPU (WebGL / GLSL) con atlas de fuentes para renderizar toda la escena 3D en arte ASCII a tiempo real. Incluye máquina de estados e IA para el jefe, sistema de colisiones y terreno, motor de audio procedural con Web Audio API, soporte táctil para móviles (PWA) y despliegue containerizado con Docker.',
+    },
+    en: {
+      title: 'ASCII BOSS FIGHT',
+      short: '3D browser boss-fight game featuring a custom GPU ASCII rendering pipeline (Three.js & WebGL).',
+      long: '3D browser action game built with TypeScript, Three.js, and Vite. Implements a custom GPU post-processing pipeline (WebGL / GLSL) with a font atlas to render the entire 3D scene in real-time ASCII art. Features boss AI and combat state machine, arena collision and terrain height systems, a procedural Web Audio API sound engine, mobile touch controls (PWA), and containerized deployment with Docker.',
+    },
+    img: '/ascii-boss.jpg',
+    tech: ['TypeScript', 'Three.js', 'WebGL / GLSL', 'Vite', 'Web Audio API', 'Docker'],
+    demo: 'https://gabrielmq.is-a.dev/ascii/',
+    git: 'https://github.com/gabriel72188/Jueguillo-de-prueba-ascii.git',
+    n: '01',
+  },
+  {
+    es: {
       title: 'NOMADS GARDEN',
       short: 'Plataforma web ultrarrápida con arquitectura Headless CMS (WordPress) y enfoque estricto en SEO y WPO.',
       long: 'Plataforma web moderna y ultrarrápida, implementa una arquitectura de Headless CMS utilizando WordPress en el backend para una gestión de contenidos dinámica y totalmente desacoplada. Desarrollada para presentar un catálogo de servicios, gastronomía y experiencias de ocio. El frontend está diseñado con un enfoque estricto en rendimiento (WPO) y SEO, destacando por su estructura modular y soporte multilingüe nativo para captar de forma eficiente a un público internacional.',
@@ -24,7 +41,7 @@ export const projects: Project[] = [
     tech: ['Astro', 'WordPress (Headless)', 'Tailwind CSS', 'TypeScript', 'i18n', 'Docker'],
     demo: 'https://www.nomadsgarden.com/',
     git: 'https://github.com/gabriel72188/Nomas-garden.git',
-    n: '01',
+    n: '02',
   },
   {
     es: {
@@ -41,7 +58,7 @@ export const projects: Project[] = [
     tech: ['React', 'Vite', 'Tailwind CSS', 'PostCSS', 'ESLint', 'JavaScript'],
     demo: 'https://gabrielmq.is-a.dev/peliculas/',
     git: 'https://github.com/gabriel72188/peliculas.git',
-    n: '02',
+    n: '03',
   },
   {
     es: {
@@ -58,7 +75,7 @@ export const projects: Project[] = [
     tech: ['Astro', 'Tailwind CSS', 'Git CMS', 'PHP', 'GitHub Actions', 'i18n'],
     demo: 'https://www.pickleballaguilas.club/es/',
     git: 'https://github.com/gabriel72188/pickleball-aguilas.git',
-    n: '03',
+    n: '04',
   },
   {
     es: {
@@ -75,7 +92,7 @@ export const projects: Project[] = [
     tech: ['TypeScript', 'Nuxt.js', 'NestJS', 'Microservicios', 'NATS', 'Prisma ORM', 'Docker', 'Kubernetes'],
     demo: 'https://inventapp.store',
     git: 'https://github.com/JorgeAsca/Ivent_app.git',
-    n: '04',
+    n: '05',
   },
 ];
 
