@@ -2,7 +2,7 @@ export const en = {
   nav: { inicio: 'Home', about: 'About', proyectos: 'Projects', contacto: 'Contact' },
   hero: {
     tag: 'Available',
-    sub: 'WEB DEVELOPER',
+    sub: 'DEVELOPER',
     cta: 'View projects',
     cta2: 'Contact me',
   },

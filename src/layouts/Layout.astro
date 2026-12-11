@@ -6,7 +6,7 @@ interface Props {
   title?: string;
   hasHero?: boolean;
 }
-const { title = "Gabriel - Web Developer", hasHero = true } = Astro.props;
+const { title = "Gabriel - Developer", hasHero = true } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const altLang = lang === "es" ? "en" : "es";
